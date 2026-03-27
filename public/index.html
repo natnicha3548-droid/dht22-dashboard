@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DHT22 IoT Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>DHT22 Sensor Dashboard</h1>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>อุณหภูมิปัจจุบัน</h3>
+                <p id="current-temp">-- °C</p>
+            </div>
+            <div class="stat-card">
+                <h3>ความชื้นปัจจุบัน</h3>
+                <p id="current-humidity">-- %</p>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="sensorChart"></canvas>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
